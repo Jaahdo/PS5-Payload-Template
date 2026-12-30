@@ -37,7 +37,7 @@
  *   0 = only from another device (laptop, phone) at that address; the PS5
  *       browser is not launched. */
 #ifndef APP_OPEN_IN_CONSOLE_BROWSER
-#define APP_OPEN_IN_CONSOLE_BROWSER 
+#define APP_OPEN_IN_CONSOLE_BROWSER 0
 #endif
 
 /* Anti-CSRF header: a POST must carry "<name>: 1" or handlers can reject it
